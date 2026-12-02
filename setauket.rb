@@ -1,11 +1,10 @@
 class Setauket < Formula
   desc "Local cross-harness context storage for coding agents"
   homepage "https://github.com/kplawver/setauket"
-  url "https://github.com/kplawver/setauket/archive/refs/tags/0.8.6.tar.gz"
-  sha256 "1abf8a3f15e2c14ee7c82561c8ef8a515557be2faf099cd700a7467d5e23c468"
+  url "https://github.com/kplawver/setauket/archive/refs/tags/0.9.0.tar.gz"
+  sha256 "bbb51d2d89db2fca0a9b335d38dbeb76392b09fb35f370c17701a79d361a797a"
   license "MIT"
 
-  depends_on "llama.cpp"
   depends_on "python@3.12"
   depends_on "uv"
 
@@ -31,7 +30,7 @@ class Setauket < Formula
 
   service do
     run [opt_bin/"setauket", "serve"]
-    environment_variables PATH: "#{formula_opt_bin("llama.cpp")}:#{HOMEBREW_PREFIX}/bin:/usr/bin:/bin"
+    environment_variables PATH: "#{HOMEBREW_PREFIX}/bin:/usr/bin:/bin"
     keep_alive true
     log_path var/"log/setauket.log"
     error_log_path var/"log/setauket.err.log"
