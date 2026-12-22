@@ -1,8 +1,8 @@
 class Clothesline < Formula
   desc "Durable local messaging between coding agents"
   homepage "https://github.com/kplawver/clothesline"
-  url "https://github.com/kplawver/clothesline/archive/refs/tags/0.9.1.tar.gz"
-  sha256 "032d5b2068b4bcff6cadda305ef3266a222f9561d30e8fa5401b8d53fb2892c5"
+  url "https://github.com/kplawver/clothesline/archive/refs/tags/0.10.0.tar.gz"
+  sha256 "39fc2bad3b0ad905fc0d0f490ed06736df106e2748bb4804be60a63ebbffa8e9"
   license "MIT"
 
   depends_on "python@3.12"
