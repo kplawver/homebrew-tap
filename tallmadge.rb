@@ -1,8 +1,8 @@
 class Tallmadge < Formula
   desc "CLI manager for ~/.agents/ and AI coding harness extensions"
   homepage "https://github.com/kplawver/tallmadge"
-  url "https://github.com/kplawver/tallmadge/archive/refs/tags/0.11.0.tar.gz"
-  sha256 "6c52aa5d97565968eae02b6ff6c1ef13c9414af698ca01de36df4943576cdd32"
+  url "https://github.com/kplawver/tallmadge/archive/refs/tags/0.12.0.tar.gz"
+  sha256 "7e4be6c87b7065fef60a81bf0d1f2652ed6a10511bde15b565378a9610b67098"
   license "MIT"
 
   depends_on "ruby"
