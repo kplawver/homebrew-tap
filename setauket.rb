@@ -1,8 +1,8 @@
 class Setauket < Formula
   desc "Local cross-harness context storage for coding agents"
   homepage "https://github.com/kplawver/setauket"
-  url "https://github.com/kplawver/setauket/archive/refs/tags/0.9.0.tar.gz"
-  sha256 "bbb51d2d89db2fca0a9b335d38dbeb76392b09fb35f370c17701a79d361a797a"
+  url "https://github.com/kplawver/setauket/archive/refs/tags/0.10.0.tar.gz"
+  sha256 "ed6aa6c494ce2d4a80b46145eb0ea1aa20cf5d7bc119b064b2ea9539d9b3c55d"
   license "MIT"
 
   depends_on "python@3.12"
